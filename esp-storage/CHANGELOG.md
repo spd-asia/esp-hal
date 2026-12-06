@@ -19,6 +19,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Removed
 
 
+## [v0.11.0] - 2026-12-06
+
 ## [v0.10.0] - 2026-08-25
 
 ### Added
@@ -118,4 +120,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [v0.8.1]: https://github.com/esp-rs/esp-hal/compare/esp-storage-v0.8.0...esp-storage-v0.8.1
 [v0.9.0]: https://github.com/esp-rs/esp-hal/compare/esp-storage-v0.8.1...esp-storage-v0.9.0
 [v0.10.0]: https://github.com/esp-rs/esp-hal/compare/esp-storage-v0.9.0...esp-storage-v0.10.0
-[Unreleased]: https://github.com/esp-rs/esp-hal/compare/esp-storage-v0.10.0...HEAD
+[v0.11.0]: https://github.com/esp-rs/esp-hal/compare/esp-storage-v0.10.0...esp-storage-v0.11.0
+[Unreleased]: https://github.com/esp-rs/esp-hal/compare/esp-storage-v0.11.0...HEAD

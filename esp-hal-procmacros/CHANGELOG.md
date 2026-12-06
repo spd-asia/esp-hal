@@ -19,6 +19,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Removed
 
 
+## [v0.24.0] - 2026-12-06
+
 ## [v0.23.0] - 2026-08-24
 
 ### Added
@@ -152,4 +154,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [v0.21.0]: https://github.com/esp-rs/esp-hal/compare/esp-hal-procmacros-v0.20.0...esp-hal-procmacros-v0.21.0
 [v0.22.0]: https://github.com/esp-rs/esp-hal/compare/esp-hal-procmacros-v0.21.0...esp-hal-procmacros-v0.22.0
 [v0.23.0]: https://github.com/esp-rs/esp-hal/compare/esp-hal-procmacros-v0.22.0...esp-hal-procmacros-v0.23.0
-[Unreleased]: https://github.com/esp-rs/esp-hal/compare/esp-hal-procmacros-v0.23.0...HEAD
+[v0.24.0]: https://github.com/esp-rs/esp-hal/compare/esp-hal-procmacros-v0.23.0...esp-hal-procmacros-v0.24.0
+[Unreleased]: https://github.com/esp-rs/esp-hal/compare/esp-hal-procmacros-v0.24.0...HEAD

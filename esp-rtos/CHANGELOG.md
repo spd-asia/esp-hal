@@ -19,6 +19,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Removed
 
 
+## [v0.5.0] - 2026-12-06
+
 ## [v0.4.0] - 2026-08-25
 
 ### Added
@@ -117,4 +119,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [v0.2.0]: https://github.com/esp-rs/esp-hal/compare/esp-rtos-v0.1.1...esp-rtos-v0.2.0
 [v0.3.0]: https://github.com/esp-rs/esp-hal/compare/esp-rtos-v0.2.0...esp-rtos-v0.3.0
 [v0.4.0]: https://github.com/esp-rs/esp-hal/compare/esp-rtos-v0.3.0...esp-rtos-v0.4.0
-[Unreleased]: https://github.com/esp-rs/esp-hal/compare/esp-rtos-v0.4.0...HEAD
+[v0.5.0]: https://github.com/esp-rs/esp-hal/compare/esp-rtos-v0.4.0...esp-rtos-v0.5.0
+[Unreleased]: https://github.com/esp-rs/esp-hal/compare/esp-rtos-v0.5.0...HEAD

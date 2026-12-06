@@ -19,6 +19,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Removed
 
 
+## [v0.5.0] - 2026-12-06
+
 ## [v0.4.2] - 2026-09-15
 
 ### Added
@@ -103,4 +105,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [v0.4.0]: https://github.com/esp-rs/esp-hal/compare/esp-radio-rtos-driver-v0.3.0...esp-radio-rtos-driver-v0.4.0
 [v0.4.1]: https://github.com/esp-rs/esp-hal/compare/esp-radio-rtos-driver-v0.4.0...esp-radio-rtos-driver-v0.4.1
 [v0.4.2]: https://github.com/esp-rs/esp-hal/compare/esp-radio-rtos-driver-v0.4.1...esp-radio-rtos-driver-v0.4.2
-[Unreleased]: https://github.com/esp-rs/esp-hal/compare/esp-radio-rtos-driver-v0.4.2...HEAD
+[v0.5.0]: https://github.com/esp-rs/esp-hal/compare/esp-radio-rtos-driver-v0.4.2...esp-radio-rtos-driver-v0.5.0
+[Unreleased]: https://github.com/esp-rs/esp-hal/compare/esp-radio-rtos-driver-v0.5.0...HEAD

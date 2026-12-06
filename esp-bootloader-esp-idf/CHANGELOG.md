@@ -15,10 +15,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
-- ESP32-C61: RAM and the `#[ram(reclaimed)]` region end 1 KB lower, below the ROM's data, as in ESP-IDF v6.1 (#6694)
 
 ### Removed
 
+
+## [v0.7.0] - 2026-12-06
+
+### Fixed
+
+- ESP32-C61: RAM and the `#[ram(reclaimed)]` region end 1 KB lower, below the ROM's data, as in ESP-IDF v6.1 (#6694)
 
 ## [v0.6.0] - 2026-08-25
 
@@ -134,4 +139,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [v0.4.0]: https://github.com/esp-rs/esp-hal/compare/esp-bootloader-esp-idf-v0.3.0...esp-bootloader-esp-idf-v0.4.0
 [v0.5.0]: https://github.com/esp-rs/esp-hal/compare/esp-bootloader-esp-idf-v0.4.0...esp-bootloader-esp-idf-v0.5.0
 [v0.6.0]: https://github.com/esp-rs/esp-hal/compare/esp-bootloader-esp-idf-v0.5.0...esp-bootloader-esp-idf-v0.6.0
-[Unreleased]: https://github.com/esp-rs/esp-hal/compare/esp-bootloader-esp-idf-v0.6.0...HEAD
+[v0.7.0]: https://github.com/esp-rs/esp-hal/compare/esp-bootloader-esp-idf-v0.6.0...esp-bootloader-esp-idf-v0.7.0
+[Unreleased]: https://github.com/esp-rs/esp-hal/compare/esp-bootloader-esp-idf-v0.7.0...HEAD

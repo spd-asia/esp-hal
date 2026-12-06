@@ -19,6 +19,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Removed
 
 
+## [v0.1.6] - 2026-12-06
+
 ## [v0.1.5] - 2026-08-24
 
 ### Added
@@ -74,4 +76,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [v0.1.3]: https://github.com/esp-rs/esp-hal/compare/esp-rom-sys-v0.1.2...esp-rom-sys-v0.1.3
 [v0.1.4]: https://github.com/esp-rs/esp-hal/compare/esp-rom-sys-v0.1.3...esp-rom-sys-v0.1.4
 [v0.1.5]: https://github.com/esp-rs/esp-hal/compare/esp-rom-sys-v0.1.4...esp-rom-sys-v0.1.5
-[Unreleased]: https://github.com/esp-rs/esp-hal/compare/esp-rom-sys-v0.1.5...HEAD
+[v0.1.6]: https://github.com/esp-rs/esp-hal/compare/esp-rom-sys-v0.1.5...esp-rom-sys-v0.1.6
+[Unreleased]: https://github.com/esp-rs/esp-hal/compare/esp-rom-sys-v0.1.6...HEAD
